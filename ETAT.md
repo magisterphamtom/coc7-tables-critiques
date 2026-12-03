@@ -16,3 +16,6 @@
 - `api.tester(cle, kind, acteurId)` : troisième paramètre facultatif, l'investigateur concerné.
 - Test FoundyTest `s-critiques-visibilite.mjs` (Gardien puis joueur) : tout OK.
 
+
+## v0.2.1 (03/12/2026)
+- Le zip de la release contient maintenant le dossier `assets` (icône de secours de la macro, utilisée quand coc7-macros-perso n'est pas actif). Rien d'autre ne change.
