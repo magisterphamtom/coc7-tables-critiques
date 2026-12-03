@@ -2,7 +2,7 @@
   "CTC.settings.auto.name": "Tirage automatique",
   "CTC.settings.auto.hint": "Désactivé : le Gardien clique sur le bouton de la carte du jet quand la conséquence colle à la scène. Activé : le tirage se fait tout seul à chaque réussite critique ou maladresse.",
   "CTC.settings.visibilite.name": "Qui voit la conséquence",
-  "CTC.settings.visibilite.hint": "Tout le monde, ou le Gardien seul (pour préparer ou adapter la conséquence avant de la raconter).",
+  "CTC.settings.visibilite.hint": "Le Gardien et le joueur concerné (le propriétaire de l'investigateur qui a fait le jet), le Gardien seul (pour préparer la conséquence avant de la raconter), ou toute la table.",
   "CTC.settings.visibilite.public": "Tout le monde",
   "CTC.settings.visibilite.mj": "Le Gardien seulement",
   "CTC.bouton.critique": "Conséquence de la réussite critique",
@@ -21,5 +21,8 @@
   "CTC.test.famille": "Compétence",
   "CTC.test.kind": "Résultat",
   "CTC.test.effet": "Aussi l'effet plein écran (Critiques du Mythe)",
-  "CTC.test.go": "Tirer"
+  "CTC.test.go": "Tirer",
+  "CTC.settings.visibilite.concerne": "Le Gardien et le joueur concerné",
+  "CTC.test.qui": "Investigateur concerné",
+  "CTC.test.personne": "— personne (Gardien seul) —"
 }

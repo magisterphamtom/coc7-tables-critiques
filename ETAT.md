@@ -8,3 +8,11 @@
 - Fenêtre d'essai sans jet : bouton dans les réglages du module (menu), `api.tester()` pour une macro, `api.tester(cle, kind)` pour tirer directement ; déclenche aussi l'effet de Critiques du Mythe s'il est actif.
 
 - Bannière 1280×320 (`.github/banner.png`) en tête du README, dépôt public créé par Stéphane le 25/11/2026, code poussé sur `main`.
+
+## v0.2.0 (03/12/2026)
+- **Qui voit la conséquence** (demande de Stéphane : toute la table voyait le résultat) : nouveau choix « Le Gardien et le joueur concerné », **par défaut**. La carte est chuchotée aux Gardiens et aux joueurs propriétaires de l'investigateur qui a fait le jet (et à l'auteur du jet s'il est joueur). Autres choix : « Le Gardien seulement », « Tout le monde ». Le bouton « Retirer » garde les mêmes destinataires.
+- **Macro « Tables de critiques (Gardien) »** créée une fois au lancement dans le dossier de macros « Outils de la table », visible du Gardien seul : elle ouvre la fenêtre de tirage sans jet, qui propose maintenant l'**investigateur concerné**. Icône dorée de `coc7-macros-perso` (copie dans `assets/macro-tables-critiques.svg`). Réglage monde `macroCreee`.
+- Un monde où le réglage avait été enregistré sur « Tout le monde » le garde : le changer dans les réglages du module.
+- `api.tester(cle, kind, acteurId)` : troisième paramètre facultatif, l'investigateur concerné.
+- Test FoundyTest `s-critiques-visibilite.mjs` (Gardien puis joueur) : tout OK.
+

@@ -2,7 +2,7 @@
   "id": "coc7-tables-critiques",
   "title": "CoC7 Tables de critiques",
   "description": "A consequence table for each CoC7 skill, drawn on a critical success or a fumble (button on the roll card for the Keeper, or automatic). Editable RollTables, themed chat card. / Une table de conséquences par compétence CoC7, tirée sur une réussite critique ou une maladresse (bouton sur la carte du jet pour le Gardien, ou automatique).",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "magisterphamtom"
@@ -43,7 +43,7 @@
   ],
   "url": "https://github.com/magisterphamtom/coc7-tables-critiques",
   "manifest": "https://github.com/magisterphamtom/coc7-tables-critiques/releases/latest/download/module.json",
-  "download": "https://github.com/magisterphamtom/coc7-tables-critiques/releases/download/v0.1.0/module.zip",
+  "download": "https://github.com/magisterphamtom/coc7-tables-critiques/releases/download/v0.2.0/module.zip",
   "bugs": "https://github.com/magisterphamtom/coc7-tables-critiques/issues",
   "readme": "https://github.com/magisterphamtom/coc7-tables-critiques/blob/main/README.md",
   "license": "MIT"

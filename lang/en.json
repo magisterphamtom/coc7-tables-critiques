@@ -2,7 +2,7 @@
   "CTC.settings.auto.name": "Automatic draw",
   "CTC.settings.auto.hint": "Off: the Keeper clicks the button on the roll card when the consequence fits the scene. On: the draw happens by itself on every critical success or fumble.",
   "CTC.settings.visibilite.name": "Who sees the consequence",
-  "CTC.settings.visibilite.hint": "Everyone, or the Keeper only (to prepare or adapt the consequence before narrating it).",
+  "CTC.settings.visibilite.hint": "The Keeper and the player concerned (owner of the investigator who rolled), the Keeper only (to prepare the consequence before narrating it), or the whole table.",
   "CTC.settings.visibilite.public": "Everyone",
   "CTC.settings.visibilite.mj": "Keeper only",
   "CTC.bouton.critique": "Critical success consequence",
@@ -21,5 +21,8 @@
   "CTC.test.famille": "Skill",
   "CTC.test.kind": "Result",
   "CTC.test.effet": "Also the full-screen effect (Critiques du Mythe)",
-  "CTC.test.go": "Draw"
+  "CTC.test.go": "Draw",
+  "CTC.settings.visibilite.concerne": "The Keeper and the player concerned",
+  "CTC.test.qui": "Investigator concerned",
+  "CTC.test.personne": "— nobody (Keeper only) —"
 }
